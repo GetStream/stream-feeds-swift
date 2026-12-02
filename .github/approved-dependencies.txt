@@ -166,10 +166,12 @@ pkg:gem/xcpretty-travis-formatter
 pkg:gem/xcsize
 pkg:gem/xctest_list
 pkg:githubactions/8398a7/action-slack
+pkg:githubactions/actions/cache
 pkg:githubactions/actions/checkout
 pkg:githubactions/actions/create-github-app-token
 pkg:githubactions/actions/dependency-review-action
 pkg:githubactions/actions/github-script
 pkg:githubactions/actions/upload-artifact
+pkg:githubactions/ruby/setup-ruby
 pkg:swift/github.com/getstream/stream-core-swift
 pkg:swift/github.com/getstream/stream-logs-ui-swift
