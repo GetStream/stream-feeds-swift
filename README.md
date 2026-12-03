@@ -15,6 +15,21 @@ This is the official iOS SDK for StreamFeeds, a platform for building apps with 
 
 For detailed examples and supported features, please check out our [docs](https://getstream.io/activity-feeds/docs/ios/).
 
+## Current Version
+
+The SDK is pre-1.0, and **0.x** releases are the current versions. They support Activity Feeds V3. Read the [documentation](https://getstream.io/activity-feeds/docs/ios/), and find the latest release on the [releases page](https://github.com/GetStream/stream-feeds-swift/releases).
+
+Newer features include:
+
+- **Polls** in activities
+- **Pinned activities**
+- **Stories**
+- **Bookmarks** and bookmark folders
+- **Notification feeds**
+- **Collections**: enrich activities with shared data
+- **Push notification preferences**
+- **Activity feedback**: hide activities or show fewer like them
+
 ## Quick Links
 
 - [AI Agent Skills](https://getstream.io/agent-skills/docs/skills/stream-swift/) for Claude Code, Cursor, and Codex
