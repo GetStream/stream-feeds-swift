@@ -1,0 +1,24 @@
+{
+  "originHash" : "1b81a40d42c61eb2cc0d154f290bbf065b80ed2dea16ee5c9fee60696ff1d21e",
+  "pins" : [
+    {
+      "identity" : "stream-core-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-core-swift.git",
+      "state" : {
+        "revision" : "880e48dc91ea15de2f104ae4f6da38d185846a0d",
+        "version" : "0.18.0"
+      }
+    },
+    {
+      "identity" : "stream-logs-ui-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-logs-ui-swift.git",
+      "state" : {
+        "revision" : "47b7c4621169c398adacb4000ad171ae81a5adf5",
+        "version" : "0.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}
