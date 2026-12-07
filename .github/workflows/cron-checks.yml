@@ -31,7 +31,7 @@ jobs:
     strategy:
       matrix:
         include:
-          - ios: "26.2"
+          - ios: "26.5"
             device: "iPhone 17 Pro"
             setup_runtime: false
           - ios: "16.4"
@@ -40,7 +40,7 @@ jobs:
       fail-fast: false
     runs-on: { group: scaleway-macos }
     env:
-      XCODE_VERSION: "26.2"
+      XCODE_VERSION: "26.6"
       IOS_SIMULATOR_DEVICE: "${{ matrix.device }} (${{ matrix.ios }})"
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -75,8 +75,8 @@ jobs:
     strategy:
       matrix:
         include:
-          - xcode: 26.2 # swift 6.2
-          - xcode: 16.4 # swift 6.1
+          - xcode: 26.6
+            os: macos-15
       fail-fast: false
     runs-on: { group: scaleway-macos }
     steps:
