@@ -32,7 +32,6 @@ jobs:
       - name: "Fastlane - Publish Release"
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
-          COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
           MATCH_PASSWORD: ${{ secrets.MATCH_PASSWORD }}
           APPSTORE_API_KEY: ${{ secrets.APPSTORE_API_KEY }}
         run: bundle exec fastlane publish_release --verbose
