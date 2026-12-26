@@ -63,19 +63,19 @@ extension DemoAppConfig {
         tokenForUser: { userId in
             switch userId {
             case "luke_skywalker":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibHVrZV9za3l3YWxrZXIifQ.zuAJWZfZWPFJYYItt1QQnUl2IlTq6PcBPStrcD_U91A"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODQsInVzZXJfaWQiOiJsdWtlX3NreXdhbGtlciJ9.c_Jj5lc2MkPKTtYRmrnaKOunRmDodVen8qURS6Wjo3o"
             case "martin":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWFydGluIn0.w4IhPDZXHTnY_JTZqT5f75TpZ-Qq5gFgXHM8-mkjYjg"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODQsInVzZXJfaWQiOiJtYXJ0aW4ifQ.MpYtVehcTJk3UB3xvKcgYr8kDu1PkfKTHSa5gwpnOzQ"
             case "tommaso":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidG9tbWFzbyJ9.3sl5XZMbSVvBfJhoT6islSfNMlPU46uZeKr_UCFESWY"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODUsInVzZXJfaWQiOiJ0b21tYXNvIn0.jslgatfFD-yZ88PWkO6fNB4wkt-KjKcjwgSrumy0T9s"
             case "thierry":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidGhpZXJyeSJ9.2vI4zX2WB6zlSZQdAwLqwRo8RRTPMDKLQF3lNJTiIG8"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODUsInVzZXJfaWQiOiJ0aGllcnJ5In0.hC9pyCX6kAUW9cnbln_TwPuEzD2nyMxGeGVYuakaPg8"
             case "marcelo":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWFyY2VsbyJ9.JGUi40Ew7SyrGab1AAr0pIXPKfqVMTiyPJPCs8EFaVY"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODQsInVzZXJfaWQiOiJtYXJjZWxvIn0.4xlda0k7DDcJtpy53OMqEJYLcPJL_MboYHnsfc-CXA8"
             case "kanat":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoia2FuYXQifQ.J7N5-RSAStR8UF3g7ce-fSSgBSLTszr5St3MwFBujfs"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODQsInVzZXJfaWQiOiJrYW5hdCJ9.h96Y79GULXt8PSJ0h9JwjCrTiPCapOpyRs7Gi9LYZOE"
             case "toomas":
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidG9vbWFzIn0.JOSpmeEbwIdVu1SoT7y4dZknkbQE_fEDQn5mac9yzU0"
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgyNzkwODUsInVzZXJfaWQiOiJ0b29tYXMifQ.ve8hRGSPsciSJ6MT2lOAoEORtnsnR46QH9X2fhEyaOE"
             default:
                 ""
             }
