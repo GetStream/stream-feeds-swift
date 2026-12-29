@@ -212,8 +212,7 @@ struct FeedList_Tests {
                 // Additional response for the refetch
                 .init(
                     matching: .pathPrefix("/api/v2/feeds/feeds/query"),
-                    payload:
-                    QueryFeedsResponse.dummy(
+                    payload: QueryFeedsResponse.dummy(
                         feeds: [
                             .dummy(id: "feed-1", name: "First Feed", createdAt: Date.fixed()),
                             .dummy(id: "feed-2", name: "Second Feed", createdAt: Date.fixed(offset: 1)),
@@ -327,8 +326,7 @@ struct FeedList_Tests {
                 [
                     .init(
                         matching: .pathPrefix("/api/v2/feeds/feeds/query"),
-                        payload:
-                        QueryFeedsResponse.dummy(
+                        payload: QueryFeedsResponse.dummy(
                             feeds: [
                                 .dummy(
                                     createdAt: Date.fixed(),
