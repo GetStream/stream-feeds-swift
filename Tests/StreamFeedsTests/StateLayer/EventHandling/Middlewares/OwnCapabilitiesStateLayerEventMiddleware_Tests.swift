@@ -191,12 +191,18 @@ struct OwnCapabilitiesStateLayerEventMiddleware_Tests {
         
         let user4FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
         let user4Capabilities: Set<FeedOwnCapability> = [.readFeed, .deleteOwnActivityReaction]
-        await client.stateLayerEventPublisher.sendEvent(.activityReactionDeleted(makeReactionData("activity-2"), makeActivityData(user4FeedId.rawValue, user4Capabilities), user4FeedId), source: .local)
+        await client.stateLayerEventPublisher.sendEvent(
+            .activityReactionDeleted(makeReactionData("activity-2"), makeActivityData(user4FeedId.rawValue, user4Capabilities), user4FeedId),
+            source: .local
+        )
         feedIdCounter += 1
         
         let user5FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
         let user5Capabilities: Set<FeedOwnCapability> = [.readFeed, .addActivityReaction]
-        await client.stateLayerEventPublisher.sendEvent(.activityReactionUpdated(makeReactionData("activity-3"), makeActivityData(user5FeedId.rawValue, user5Capabilities), user5FeedId), source: .local)
+        await client.stateLayerEventPublisher.sendEvent(
+            .activityReactionUpdated(makeReactionData("activity-3"), makeActivityData(user5FeedId.rawValue, user5Capabilities), user5FeedId),
+            source: .local
+        )
         feedIdCounter += 1
         
         let user6FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
@@ -244,7 +250,10 @@ struct OwnCapabilitiesStateLayerEventMiddleware_Tests {
         feedIdCounter += 1
         let user15FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
         let user15Capabilities: Set<FeedOwnCapability> = [.readFeed, .queryFollows]
-        await client.stateLayerEventPublisher.sendEvent(.feedFollowAdded(makeFollowData(user14FeedId.rawValue, user15FeedId.rawValue, user14Capabilities, user15Capabilities), user14FeedId), source: .local)
+        await client.stateLayerEventPublisher.sendEvent(
+            .feedFollowAdded(makeFollowData(user14FeedId.rawValue, user15FeedId.rawValue, user14Capabilities, user15Capabilities), user14FeedId),
+            source: .local
+        )
         feedIdCounter += 1
         
         let user16FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
@@ -252,7 +261,10 @@ struct OwnCapabilitiesStateLayerEventMiddleware_Tests {
         feedIdCounter += 1
         let user17FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
         let user17Capabilities: Set<FeedOwnCapability> = [.readFeed, .queryFollows]
-        await client.stateLayerEventPublisher.sendEvent(.feedFollowDeleted(makeFollowData(user16FeedId.rawValue, user17FeedId.rawValue, user16Capabilities, user17Capabilities), user16FeedId), source: .local)
+        await client.stateLayerEventPublisher.sendEvent(
+            .feedFollowDeleted(makeFollowData(user16FeedId.rawValue, user17FeedId.rawValue, user16Capabilities, user17Capabilities), user16FeedId),
+            source: .local
+        )
         feedIdCounter += 1
         
         let user18FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
@@ -260,7 +272,10 @@ struct OwnCapabilitiesStateLayerEventMiddleware_Tests {
         feedIdCounter += 1
         let user19FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
         let user19Capabilities: Set<FeedOwnCapability> = [.readFeed, .updateFeedFollowers]
-        await client.stateLayerEventPublisher.sendEvent(.feedFollowUpdated(makeFollowData(user18FeedId.rawValue, user19FeedId.rawValue, user18Capabilities, user19Capabilities), user18FeedId), source: .local)
+        await client.stateLayerEventPublisher.sendEvent(
+            .feedFollowUpdated(makeFollowData(user18FeedId.rawValue, user19FeedId.rawValue, user18Capabilities, user19Capabilities), user18FeedId),
+            source: .local
+        )
         feedIdCounter += 1
         
         let user20FeedId = FeedId(rawValue: "user:user\(feedIdCounter)")
