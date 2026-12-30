@@ -19,8 +19,7 @@ public struct GiphyCommandHandler: CommandHandler, @unchecked Sendable {
     ) {
         self.id = id
         typingSuggester = TypingSuggester(
-            options:
-            TypingSuggestionOptions(
+            options: TypingSuggestionOptions(
                 symbol: commandSymbol,
                 shouldTriggerOnlyAtStart: true
             )

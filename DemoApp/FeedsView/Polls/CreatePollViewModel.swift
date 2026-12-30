@@ -102,8 +102,7 @@ import SwiftUI
         Task {
             do {
                 try await feed.createPoll(
-                    request:
-                    .init(
+                    request: .init(
                         allowAnswers: allowComments,
                         allowUserSuggestedOptions: suggestAnOption,
                         custom: [:],

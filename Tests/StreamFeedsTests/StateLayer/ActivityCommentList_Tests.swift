@@ -43,8 +43,7 @@ struct ActivityCommentList_Tests {
     @Test func paginationLoadsMoreComments() async throws {
         // Sort by newest first
         let client = defaultClient(
-            additionalPayloads:
-            [
+            additionalPayloads: [
                 GetCommentsResponse.dummy(
                     comments: [
                         .dummy(

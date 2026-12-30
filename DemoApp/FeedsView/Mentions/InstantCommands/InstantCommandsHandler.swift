@@ -21,8 +21,7 @@ public class InstantCommandsHandler: CommandHandler, @unchecked Sendable {
         self.commands = commands
         self.id = id
         typingSuggester = TypingSuggester(
-            options:
-            TypingSuggestionOptions(
+            options: TypingSuggestionOptions(
                 symbol: symbol,
                 shouldTriggerOnlyAtStart: true
             )
