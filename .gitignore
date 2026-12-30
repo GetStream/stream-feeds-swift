@@ -124,3 +124,10 @@ Credentials.xcconfig
 
 # Cursor/VS Code Settings
 .vscode/settings.json
+
+# Claude
+.claude/*
+!.claude/skills
+
+# Agent plans
+.plans/
